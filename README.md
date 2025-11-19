@@ -21,9 +21,9 @@ pip install pandas matplotlib
 
 ## ⚙️ Como Executar o Projeto
 
-O projeto é executado inteiramente a partir do notebook **`AluraStoreBrasil (2).ipynb`**.
+O projeto é executado inteiramente a partir do notebook **`AluraStoreBrasil.ipynb`**.
 
-1.  **Abra o Notebook:** Carregue o arquivo `AluraStoreBrasil (2).ipynb` em um ambiente Jupyter (como JupyterLab ou Google Colab).
+1.  **Abra o Notebook:** Carregue o arquivo `AluraStoreBrasil.ipynb` em um ambiente Jupyter (como JupyterLab ou Google Colab).
 2.  **Execução Sequencial:** Execute as células do notebook sequencialmente. O código está dividido em seções (`#1. Análise do faturamento`, `#2. Vendas por Categoria`, etc.).
 3.  **Visualização:** A execução irá gerar as métricas e os gráficos (pizza e barras) que subsidiaram o relatório final.
 
